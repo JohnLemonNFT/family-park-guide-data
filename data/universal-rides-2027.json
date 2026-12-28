@@ -1,0 +1,390 @@
+{
+  "_meta": {
+    "updated": "2026-12-27",
+    "source": "Official Universal Orlando Resort height, Child Swap, and ride locker policies (Epic Universe, Islands of Adventure, Universal Studios Florida) for 2027",
+    "companionRule": "At Universal Orlando Resort, guests under 48 inches (122 cm) must be accompanied by a supervising companion (age 14 or older) on rides with height minimums and must be able to sit upright unassisted.",
+    "lockerRule": "Rides with mandatory lockers provide free small lockers (~14\" W x 5.5\" H x 16.9\" D) for the ride duration. High-thrill coasters with metal detectors (Stardust Racers, VelociCoaster, Hulk) allow zero loose items in pockets."
+  },
+  "rides": [
+    {
+      "id": "constellation-carousel",
+      "name": "Constellation Carousel",
+      "park": "Epic Universe",
+      "world": "Celestial Park",
+      "minHeightIn": 0,
+      "childSwap": false,
+      "locker": "None",
+      "thrill": "Family"
+    },
+    {
+      "id": "fyre-drill",
+      "name": "Fyre Drill",
+      "park": "Epic Universe",
+      "world": "Isle of Berk",
+      "minHeightIn": 0,
+      "childSwap": false,
+      "locker": "None",
+      "thrill": "Family Water"
+    },
+    {
+      "id": "yoshis-adventure",
+      "name": "Yoshi's Adventure",
+      "park": "Epic Universe",
+      "world": "Super Nintendo World",
+      "minHeightIn": 34,
+      "childSwap": true,
+      "locker": "None",
+      "thrill": "Gentle"
+    },
+    {
+      "id": "mario-kart-bowsers-challenge",
+      "name": "Mario Kart: Bowser's Challenge",
+      "park": "Epic Universe",
+      "world": "Super Nintendo World",
+      "minHeightIn": 40,
+      "childSwap": true,
+      "locker": "None",
+      "thrill": "Family Dark Ride"
+    },
+    {
+      "id": "mine-cart-madness",
+      "name": "Mine-Cart Madness",
+      "park": "Epic Universe",
+      "world": "Super Nintendo World",
+      "minHeightIn": 40,
+      "childSwap": true,
+      "locker": "None",
+      "thrill": "Family Coaster"
+    },
+    {
+      "id": "battle-at-the-ministry",
+      "name": "Harry Potter and the Battle at the Ministry",
+      "park": "Epic Universe",
+      "world": "Ministry of Magic",
+      "minHeightIn": 40,
+      "childSwap": true,
+      "locker": "None",
+      "thrill": "Moderate Thrill"
+    },
+    {
+      "id": "hiccups-wing-gliders",
+      "name": "Hiccup's Wing Gliders",
+      "park": "Epic Universe",
+      "world": "Isle of Berk",
+      "minHeightIn": 40,
+      "childSwap": true,
+      "locker": "Free Locker Required",
+      "thrill": "Family Launch Coaster"
+    },
+    {
+      "id": "curse-of-the-werewolf",
+      "name": "Curse of the Werewolf",
+      "park": "Epic Universe",
+      "world": "Dark Universe",
+      "minHeightIn": 40,
+      "childSwap": true,
+      "locker": "Free Locker Required",
+      "thrill": "Spinning Coaster"
+    },
+    {
+      "id": "stardust-racers",
+      "name": "Stardust Racers",
+      "park": "Epic Universe",
+      "world": "Celestial Park",
+      "minHeightIn": 48,
+      "childSwap": true,
+      "locker": "Metal Detectors + Free Locker",
+      "thrill": "Major Coaster"
+    },
+    {
+      "id": "dragon-racers-rally",
+      "name": "Dragon Racer's Rally",
+      "park": "Epic Universe",
+      "world": "Isle of Berk",
+      "minHeightIn": 48,
+      "childSwap": true,
+      "locker": "None",
+      "thrill": "Spinning Thrill"
+    },
+    {
+      "id": "monsters-unchained",
+      "name": "Monsters Unchained: The Frankenstein Experiment",
+      "park": "Epic Universe",
+      "world": "Dark Universe",
+      "minHeightIn": 48,
+      "childSwap": true,
+      "locker": "Free Locker Required",
+      "thrill": "Intense Dark Ride"
+    },
+    {
+      "id": "caro-seuss-el",
+      "name": "Caro-Seuss-el",
+      "park": "Islands of Adventure",
+      "world": "Seuss Landing",
+      "minHeightIn": 0,
+      "childSwap": false,
+      "locker": "None",
+      "thrill": "Gentle"
+    },
+    {
+      "id": "one-fish-two-fish",
+      "name": "One Fish, Two Fish, Red Fish, Blue Fish",
+      "park": "Islands of Adventure",
+      "world": "Seuss Landing",
+      "minHeightIn": 0,
+      "childSwap": false,
+      "locker": "None",
+      "thrill": "Gentle"
+    },
+    {
+      "id": "hogwarts-express-ioa",
+      "name": "Hogwarts Express (Hogsmeade Station)",
+      "park": "Islands of Adventure",
+      "world": "Hogsmeade",
+      "minHeightIn": 0,
+      "childSwap": false,
+      "locker": "None (Park-to-Park Ticket Required)",
+      "thrill": "Gentle"
+    },
+    {
+      "id": "cat-in-the-hat",
+      "name": "The Cat in the Hat",
+      "park": "Islands of Adventure",
+      "world": "Seuss Landing",
+      "minHeightIn": 36,
+      "childSwap": true,
+      "locker": "None",
+      "thrill": "Family Dark Ride"
+    },
+    {
+      "id": "flight-of-the-hippogriff",
+      "name": "Flight of the Hippogriff",
+      "park": "Islands of Adventure",
+      "world": "Hogsmeade",
+      "minHeightIn": 36,
+      "childSwap": true,
+      "locker": "None",
+      "thrill": "Junior Coaster"
+    },
+    {
+      "id": "skull-island-kong",
+      "name": "Skull Island: Reign of Kong",
+      "park": "Islands of Adventure",
+      "world": "Skull Island",
+      "minHeightIn": 36,
+      "childSwap": true,
+      "locker": "None",
+      "thrill": "Moderate"
+    },
+    {
+      "id": "pteranodon-flyers",
+      "name": "Pteranodon Flyers (Kids 36\"–56\" Only)",
+      "park": "Islands of Adventure",
+      "world": "Jurassic Park",
+      "minHeightIn": 36,
+      "childSwap": false,
+      "locker": "None",
+      "thrill": "Kid Coaster"
+    },
+    {
+      "id": "seuss-trolley-train",
+      "name": "The High in the Sky Seuss Trolley Train Ride!",
+      "park": "Islands of Adventure",
+      "world": "Seuss Landing",
+      "minHeightIn": 40,
+      "childSwap": true,
+      "locker": "None",
+      "thrill": "Gentle"
+    },
+    {
+      "id": "amazing-spider-man",
+      "name": "The Amazing Adventures of Spider-Man",
+      "park": "Islands of Adventure",
+      "world": "Marvel Super Hero Island",
+      "minHeightIn": 40,
+      "childSwap": true,
+      "locker": "None",
+      "thrill": "Moderate 3D"
+    },
+    {
+      "id": "jurassic-park-river",
+      "name": "Jurassic Park River Adventure",
+      "park": "Islands of Adventure",
+      "world": "Jurassic Park",
+      "minHeightIn": 42,
+      "childSwap": true,
+      "locker": "None",
+      "thrill": "Water Drop"
+    },
+    {
+      "id": "popeye-bilge-rat",
+      "name": "Popeye & Bluto's Bilge-Rat Barges",
+      "park": "Islands of Adventure",
+      "world": "Toon Lagoon",
+      "minHeightIn": 42,
+      "childSwap": true,
+      "locker": "None",
+      "thrill": "Soaking Raft"
+    },
+    {
+      "id": "dudley-do-right",
+      "name": "Dudley Do-Right's Ripsaw Falls",
+      "park": "Islands of Adventure",
+      "world": "Toon Lagoon",
+      "minHeightIn": 44,
+      "childSwap": true,
+      "locker": "None",
+      "thrill": "Log Flume"
+    },
+    {
+      "id": "hagrids-motorbike",
+      "name": "Hagrid's Magical Creatures Motorbike Adventure",
+      "park": "Islands of Adventure",
+      "world": "Hogsmeade",
+      "minHeightIn": 48,
+      "childSwap": true,
+      "locker": "Free Locker Required",
+      "thrill": "Major Coaster"
+    },
+    {
+      "id": "forbidden-journey",
+      "name": "Harry Potter and the Forbidden Journey",
+      "park": "Islands of Adventure",
+      "world": "Hogsmeade",
+      "minHeightIn": 48,
+      "childSwap": true,
+      "locker": "Free Locker Required",
+      "thrill": "Intense Dark Ride"
+    },
+    {
+      "id": "velocicoaster",
+      "name": "Jurassic World VelociCoaster",
+      "park": "Islands of Adventure",
+      "world": "Jurassic Park",
+      "minHeightIn": 51,
+      "childSwap": true,
+      "locker": "Metal Detectors + Free Locker",
+      "thrill": "Extreme Coaster"
+    },
+    {
+      "id": "doctor-doom-fearfall",
+      "name": "Doctor Doom's Fearfall",
+      "park": "Islands of Adventure",
+      "world": "Marvel Super Hero Island",
+      "minHeightIn": 52,
+      "childSwap": true,
+      "locker": "None",
+      "thrill": "Drop Tower"
+    },
+    {
+      "id": "incredible-hulk",
+      "name": "The Incredible Hulk Coaster",
+      "park": "Islands of Adventure",
+      "world": "Marvel Super Hero Island",
+      "minHeightIn": 54,
+      "childSwap": true,
+      "locker": "Metal Detectors + Free Locker",
+      "thrill": "Extreme Coaster"
+    },
+    {
+      "id": "kang-and-kodos",
+      "name": "Kang & Kodos' Twirl 'n' Hurl",
+      "park": "Universal Studios Florida",
+      "world": "Springfield",
+      "minHeightIn": 0,
+      "childSwap": false,
+      "locker": "None",
+      "thrill": "Gentle"
+    },
+    {
+      "id": "minion-blast",
+      "name": "Illumination's Villain-Con Minion Blast",
+      "park": "Universal Studios Florida",
+      "world": "Minion Land",
+      "minHeightIn": 0,
+      "childSwap": false,
+      "locker": "None",
+      "thrill": "Family Walk-Through"
+    },
+    {
+      "id": "et-adventure",
+      "name": "E.T. Adventure",
+      "park": "Universal Studios Florida",
+      "world": "Woody Woodpecker / DreamWorks",
+      "minHeightIn": 34,
+      "childSwap": true,
+      "locker": "None",
+      "thrill": "Gentle"
+    },
+    {
+      "id": "trolls-trollercoaster",
+      "name": "Trolls Trollercoaster",
+      "park": "Universal Studios Florida",
+      "world": "DreamWorks Land",
+      "minHeightIn": 36,
+      "childSwap": true,
+      "locker": "None",
+      "thrill": "Junior Coaster"
+    },
+    {
+      "id": "minion-mayhem",
+      "name": "Despicable Me Minion Mayhem (Stationary Seats Any Height)",
+      "park": "Universal Studios Florida",
+      "world": "Minion Land",
+      "minHeightIn": 40,
+      "childSwap": true,
+      "locker": "None",
+      "thrill": "Motion Simulator"
+    },
+    {
+      "id": "transformers-3d",
+      "name": "Transformers: The Ride-3D",
+      "park": "Universal Studios Florida",
+      "world": "Production Central",
+      "minHeightIn": 40,
+      "childSwap": true,
+      "locker": "None",
+      "thrill": "Moderate 3D"
+    },
+    {
+      "id": "simpsons-ride",
+      "name": "The Simpsons Ride",
+      "park": "Universal Studios Florida",
+      "world": "Springfield",
+      "minHeightIn": 40,
+      "childSwap": true,
+      "locker": "None",
+      "thrill": "Motion Simulator"
+    },
+    {
+      "id": "escape-from-gringotts",
+      "name": "Harry Potter and the Escape from Gringotts",
+      "park": "Universal Studios Florida",
+      "world": "Diagon Alley",
+      "minHeightIn": 42,
+      "childSwap": true,
+      "locker": "Free Locker Required",
+      "thrill": "Indoor Coaster"
+    },
+    {
+      "id": "men-in-black",
+      "name": "MEN IN BLACK Alien Attack",
+      "park": "Universal Studios Florida",
+      "world": "World Expo",
+      "minHeightIn": 42,
+      "childSwap": true,
+      "locker": "Free Locker Required",
+      "thrill": "Interactive Ride"
+    },
+    {
+      "id": "revenge-of-the-mummy",
+      "name": "Revenge of the Mummy",
+      "park": "Universal Studios Florida",
+      "world": "New York",
+      "minHeightIn": 48,
+      "childSwap": true,
+      "locker": "Free Locker Required",
+      "thrill": "Indoor Coaster"
+    }
+  ]
+}

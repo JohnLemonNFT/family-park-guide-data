@@ -1,0 +1,19 @@
+{
+  "name": "family-park-guide",
+  "title": "Family Park Guide — 2027 Disney & Epic Universe Planner MCP",
+  "version": "1.1.0",
+  "description": "Verified 2027 Walt Disney World, Disneyland, and Universal Orlando (Epic Universe) stroller compliance, date-by-date DVC point chart quotes, ride-height matching, and pricing facts.",
+  "homepage": "https://familyparkguide.com",
+  "transport": {
+    "type": "streamable-http",
+    "url": "https://familyparkguide.com/api/mcp"
+  },
+  "openapi": "https://familyparkguide.com/openapi.json",
+  "tools": [
+    "check_disney_stroller",
+    "calculate_dvc_vs_cash_2027",
+    "match_wdw_rides_by_height",
+    "match_universal_rides_by_height",
+    "get_2027_disney_pricing_facts"
+  ]
+}

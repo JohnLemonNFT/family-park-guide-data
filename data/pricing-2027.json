@@ -1,0 +1,192 @@
+{
+  "_meta": {
+    "updated": "2026-12-27",
+    "taxRates": {
+      "floridaSalesTax": 0.065,
+      "wdwHotelRoomTax": 0.125
+    },
+    "note": "Verified 2027 baseline planning estimates. Dynamic Disney pricing varies by date; always display as transparent planning ranges."
+  },
+  "diningPlans2027": {
+    "kidsEatFree2026PromoActiveIn2027": false,
+    "plans": [
+      {
+        "id": "quick-service",
+        "name": "Quick-Service Dining Plan (2027)",
+        "adultPerNightUsd": 62.78,
+        "childPerNightUsd": 25.82,
+        "includes": "2 Quick-Service meals/night, 1 snack/night, 1 resort refillable mug per stay",
+        "taxIncluded": true,
+        "gratuityIncluded": false
+      },
+      {
+        "id": "standard-table-service",
+        "name": "Disney Dining Plan — Standard (2027)",
+        "adultPerNightUsd": 99.87,
+        "childPerNightUsd": 31.94,
+        "includes": "1 Quick-Service meal/night, 1 Table-Service meal/night, 1 snack/night, 1 resort refillable mug per stay",
+        "taxIncluded": true,
+        "gratuityIncluded": false
+      },
+      {
+        "id": "deluxe",
+        "name": "Deluxe Dining Plan (Returned for 2027)",
+        "adultPerNightUsd": 163.01,
+        "childPerNightUsd": 46.85,
+        "includes": "1 Quick-Service meal/night, 2 Table-Service meals/night, 1 snack/night, 1 resort refillable mug per stay",
+        "taxIncluded": true,
+        "gratuityIncluded": false
+      }
+    ],
+    "outOfPocketAverages": {
+      "quickServiceAdultUsd": 21,
+      "quickServiceChildUsd": 10,
+      "tableServiceAdultUsd": 56,
+      "characterBuffetAdultUsd": 68,
+      "tableServiceChildUsd": 29,
+      "characterBuffetChildUsd": 42,
+      "snackUsd": 6.5,
+      "refillableMugUsd": 22
+    }
+  },
+  "lightningLane2027": {
+    "multiPassPerPersonPerDayUsd": {
+      "magicKingdom": { "low": 23, "mid": 32, "peak": 45 },
+      "hollywoodStudios": { "low": 22, "mid": 31, "peak": 42 },
+      "epcot": { "low": 19, "mid": 27, "peak": 39 },
+      "animalKingdom": { "low": 15, "mid": 23, "peak": 35 }
+    },
+    "singlePassPerRidePerPersonUsd": {
+      "low": 14,
+      "mid": 20,
+      "peak": 28
+    },
+    "freeUnderAge": 3,
+    "bookingWindowDays": {
+      "onSite": 7,
+      "offSite": 3
+    }
+  },
+  "dvcRental2027": {
+    "dvcHotelTaxRate": 0,
+    "disneyDirectHotelTaxRate": 0.125,
+    "pointPriceTiersUsd": {
+      "advantage": 22,
+      "regular": 24,
+      "premium": 26,
+      "platinum": 29
+    },
+    "exampleResorts": [
+      {
+        "id": "saratoga-springs-studio",
+        "resort": "Saratoga Springs Resort",
+        "roomType": "Deluxe Studio (sleeps 4)",
+        "tier": "advantage",
+        "avgPointsPerNight": 12,
+        "avgCashRackPerNightUsd": 450,
+        "recommendedBookingMonthsAhead": 7
+      },
+      {
+        "id": "beach-club-studio",
+        "resort": "Disney's Beach Club Villas",
+        "roomType": "Deluxe Studio (sleeps 5)",
+        "tier": "premium",
+        "avgPointsPerNight": 21,
+        "avgCashRackPerNightUsd": 960,
+        "recommendedBookingMonthsAhead": 11
+      },
+      {
+        "id": "polynesian-studio",
+        "resort": "Polynesian Villas & Bungalows",
+        "roomType": "Deluxe Studio (sleeps 5)",
+        "tier": "premium",
+        "avgPointsPerNight": 21,
+        "avgCashRackPerNightUsd": 1000,
+        "recommendedBookingMonthsAhead": 11
+      }
+    ]
+  },
+  "familyResorts5Plus2027": [
+    {
+      "id": "all-star-music-family-suite",
+      "name": "All-Star Music Family Suite",
+      "tier": "Value",
+      "maxGuests": 6,
+      "bathrooms": 2,
+      "kitchenette": true,
+      "transport": ["Bus"],
+      "nightlyLowUsd": 330,
+      "nightlyHighUsd": 550,
+      "bestFor": "Lowest-cost on-site room with 2 full bathrooms for families of 5–6"
+    },
+    {
+      "id": "art-of-animation-family-suite",
+      "name": "Art of Animation Family Suite",
+      "tier": "Value",
+      "maxGuests": 6,
+      "bathrooms": 2,
+      "kitchenette": true,
+      "transport": ["Disney Skyliner", "Bus"],
+      "nightlyLowUsd": 480,
+      "nightlyHighUsd": 890,
+      "bestFor": "Families with toddlers/young kids wanting Skyliner access + 2 bathrooms"
+    },
+    {
+      "id": "port-orleans-riverside-5th-sleeper",
+      "name": "Port Orleans Riverside (5th-Sleeper)",
+      "tier": "Moderate",
+      "maxGuests": 5,
+      "bathrooms": 1,
+      "kitchenette": false,
+      "transport": ["Bus", "Boat to Disney Springs"],
+      "nightlyLowUsd": 330,
+      "nightlyHighUsd": 450,
+      "bestFor": "Budget-minded families of 5 when the 5th guest is under age 10"
+    },
+    {
+      "id": "fort-wilderness-cabins",
+      "name": "Cabins at Disney's Fort Wilderness",
+      "tier": "Moderate / DVC",
+      "maxGuests": 6,
+      "bathrooms": 1,
+      "kitchenette": true,
+      "transport": ["Boat to Magic Kingdom", "Bus"],
+      "nightlyLowUsd": 440,
+      "nightlyHighUsd": 750,
+      "bestFor": "Standalone privacy, full kitchen, parking right outside your door"
+    },
+    {
+      "id": "dvc-1br-villa-rental",
+      "name": "DVC 1-Bedroom Villa (via Point Rental)",
+      "tier": "Deluxe Villa",
+      "maxGuests": 5,
+      "bathrooms": 1,
+      "kitchenette": true,
+      "transport": ["Walking", "Monorail", "Skyliner", "Boat", "Bus"],
+      "nightlyLowUsd": 520,
+      "nightlyHighUsd": 850,
+      "bestFor": "Full kitchen + in-room washer/dryer + Deluxe perks at ~40–55% off Disney rack rates"
+    },
+    {
+      "id": "dvc-2br-villa-rental",
+      "name": "DVC 2-Bedroom Villa (via Point Rental)",
+      "tier": "Deluxe Villa",
+      "maxGuests": 9,
+      "bathrooms": 2,
+      "kitchenette": true,
+      "transport": ["Walking", "Monorail", "Skyliner", "Boat", "Bus"],
+      "nightlyLowUsd": 720,
+      "nightlyHighUsd": 1350,
+      "bestFor": "Families of 6–9 or multi-gen trips wanting 2–3 bathrooms + full kitchen"
+    }
+  ],
+  "affiliatePrograms": [
+    { "name": "DVC Rental Store", "network": "Keyholder Vacations", "rate": "6% per booking", "priority": 1 },
+    { "name": "Kingdom Strollers", "network": "Direct / Tapfiliate", "rate": "15% per completed rental", "priority": 2 },
+    { "name": "BabyQuip", "network": "Awin", "rate": "10% of item total", "priority": 3 },
+    { "name": "Booking.com", "network": "CJ Affiliate / Partner Center", "rate": "4%+", "priority": 4 },
+    { "name": "Vrbo", "network": "CJ / Impact", "rate": "1.5%–6% (7d cookie)", "priority": 5 },
+    { "name": "Get Away Today", "network": "Direct", "rate": "$20/package, $5/WDW ticket, $2/DL ticket", "priority": 6 },
+    { "name": "Undercover Tourist", "network": "CJ / Awin", "rate": "~$5/sale or 3%–6% tiered (30d cookie)", "priority": 7 }
+  ]
+}

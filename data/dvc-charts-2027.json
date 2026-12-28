@@ -1,0 +1,169 @@
+{
+  "_meta": {
+    "updated": "2026-12-27",
+    "year": 2027,
+    "hotelTaxRate": 0.125,
+    "note": "2027 DVC Travel Period calendar (7 seasonal tiers, Sun-Thu weekday vs Fri-Sat weekend) across 12 Walt Disney World DVC resorts. Point totals are planning estimates based on published 2027 DVC standard/resort view charts; verify final point quote with broker."
+  },
+  "pointPriceTiersUsd": {
+    "advantage": 22,
+    "regular": 24,
+    "premium": 26,
+    "platinum": 29
+  },
+  "travelPeriods2027": [
+    { "id": "tp1", "name": "Travel Period 1 (Lowest — Sep)", "multiplier": 0.78, "ranges": [["2027-09-01", "2027-09-30"]] },
+    { "id": "tp2", "name": "Travel Period 2 (Value — Jan / Early May / Late Aug)", "multiplier": 0.88, "ranges": [["2027-01-04", "2027-01-31"], ["2027-05-01", "2027-05-14"], ["2027-08-16", "2027-08-31"]] },
+    { "id": "tp3", "name": "Travel Period 3 (Moderate — Feb / Late May / Dec Early)", "multiplier": 1.0, "ranges": [["2027-02-01", "2027-02-11"], ["2027-05-15", "2027-06-10"], ["2027-12-01", "2027-12-14"]] },
+    { "id": "tp4", "name": "Travel Period 4 (Summer & Fall Fest — Jun–Mid Aug / Oct–Nov)", "multiplier": 1.12, "ranges": [["2027-06-11", "2027-08-15"], ["2027-10-01", "2027-11-22"], ["2027-11-28", "2027-11-30"]] },
+    { "id": "tp5", "name": "Travel Period 5 (Spring Break & Presidents' Week)", "multiplier": 1.28, "ranges": [["2027-02-12", "2027-03-20"], ["2027-04-04", "2027-04-30"]] },
+    { "id": "tp6", "name": "Travel Period 6 (Thanksgiving & Mid-Dec Holiday)", "multiplier": 1.42, "ranges": [["2027-11-23", "2027-11-27"], ["2027-12-15", "2027-12-23"]] },
+    { "id": "tp7", "name": "Travel Period 7 (Peak Holiday — Easter & Christmas/NYE)", "multiplier": 1.65, "ranges": [["2027-01-01", "2027-01-03"], ["2027-03-21", "2027-04-03"], ["2027-12-24", "2027-12-31"]] }
+  ],
+  "resorts": [
+    {
+      "id": "polynesian",
+      "name": "Disney's Polynesian Villas & Bungalows",
+      "area": "Magic Kingdom (Monorail & Boat)",
+      "tier": "platinum",
+      "recommendedBookingMonthsAhead": 11,
+      "rooms": {
+        "studio": { "label": "Deluxe Studio (sleeps 5)", "weekdayPts": 19, "weekendPts": 24, "cashRackUsd": 880 },
+        "oneBr": { "label": "1-Bedroom Villa — Island Tower (sleeps 5)", "weekdayPts": 38, "weekendPts": 46, "cashRackUsd": 1390 },
+        "twoBr": { "label": "2-Bedroom Villa — Island Tower (sleeps 9)", "weekdayPts": 54, "weekendPts": 65, "cashRackUsd": 2150 }
+      }
+    },
+    {
+      "id": "grand-floridian",
+      "name": "The Villas at Disney's Grand Floridian",
+      "area": "Magic Kingdom (Monorail & Walking)",
+      "tier": "platinum",
+      "recommendedBookingMonthsAhead": 11,
+      "rooms": {
+        "studio": { "label": "Resort Studio (sleeps 5)", "weekdayPts": 19, "weekendPts": 23, "cashRackUsd": 920 },
+        "oneBr": { "label": "1-Bedroom Villa (sleeps 5)", "weekdayPts": 39, "weekendPts": 47, "cashRackUsd": 1460 },
+        "twoBr": { "label": "2-Bedroom Villa (sleeps 9)", "weekdayPts": 53, "weekendPts": 64, "cashRackUsd": 2250 }
+      }
+    },
+    {
+      "id": "bay-lake-tower",
+      "name": "Bay Lake Tower at Disney's Contemporary",
+      "area": "Magic Kingdom (5-Min Walk & Monorail)",
+      "tier": "premium",
+      "recommendedBookingMonthsAhead": 11,
+      "rooms": {
+        "studio": { "label": "Deluxe Studio (sleeps 4)", "weekdayPts": 17, "weekendPts": 21, "cashRackUsd": 790 },
+        "oneBr": { "label": "1-Bedroom Villa — 2 Full Baths (sleeps 5)", "weekdayPts": 34, "weekendPts": 41, "cashRackUsd": 1240 },
+        "twoBr": { "label": "2-Bedroom Villa — 3 Full Baths (sleeps 9)", "weekdayPts": 46, "weekendPts": 56, "cashRackUsd": 1920 }
+      }
+    },
+    {
+      "id": "beach-club",
+      "name": "Disney's Beach Club Villas",
+      "area": "EPCOT & HS (Walk to EPCOT + Stormalong Bay)",
+      "tier": "platinum",
+      "recommendedBookingMonthsAhead": 11,
+      "rooms": {
+        "studio": { "label": "Deluxe Studio (sleeps 5)", "weekdayPts": 17, "weekendPts": 21, "cashRackUsd": 850 },
+        "oneBr": { "label": "1-Bedroom Villa (sleeps 4)", "weekdayPts": 33, "weekendPts": 40, "cashRackUsd": 1220 },
+        "twoBr": { "label": "2-Bedroom Villa (sleeps 8)", "weekdayPts": 44, "weekendPts": 53, "cashRackUsd": 1860 }
+      }
+    },
+    {
+      "id": "boardwalk",
+      "name": "Disney's BoardWalk Villas",
+      "area": "EPCOT & HS (Walk to Both Parks)",
+      "tier": "premium",
+      "recommendedBookingMonthsAhead": 11,
+      "rooms": {
+        "studio": { "label": "Deluxe Studio (sleeps 5)", "weekdayPts": 15, "weekendPts": 19, "cashRackUsd": 760 },
+        "oneBr": { "label": "1-Bedroom Villa (sleeps 4)", "weekdayPts": 30, "weekendPts": 37, "cashRackUsd": 1160 },
+        "twoBr": { "label": "2-Bedroom Villa (sleeps 9)", "weekdayPts": 42, "weekendPts": 51, "cashRackUsd": 1780 }
+      }
+    },
+    {
+      "id": "riviera",
+      "name": "Disney's Riviera Resort",
+      "area": "Disney Skyliner (Direct to EPCOT & HS)",
+      "tier": "premium",
+      "recommendedBookingMonthsAhead": 11,
+      "rooms": {
+        "studio": { "label": "Deluxe Studio (sleeps 5)", "weekdayPts": 18, "weekendPts": 22, "cashRackUsd": 830 },
+        "oneBr": { "label": "1-Bedroom Villa (sleeps 5)", "weekdayPts": 36, "weekendPts": 44, "cashRackUsd": 1310 },
+        "twoBr": { "label": "2-Bedroom Villa (sleeps 9)", "weekdayPts": 49, "weekendPts": 59, "cashRackUsd": 1990 }
+      }
+    },
+    {
+      "id": "copper-creek",
+      "name": "Copper Creek Villas at Wilderness Lodge",
+      "area": "Magic Kingdom (Boat & Bus)",
+      "tier": "regular",
+      "recommendedBookingMonthsAhead": 11,
+      "rooms": {
+        "studio": { "label": "Deluxe Studio (sleeps 4)", "weekdayPts": 15, "weekendPts": 19, "cashRackUsd": 720 },
+        "oneBr": { "label": "1-Bedroom Villa (sleeps 4)", "weekdayPts": 31, "weekendPts": 38, "cashRackUsd": 1140 },
+        "twoBr": { "label": "2-Bedroom Villa (sleeps 8)", "weekdayPts": 42, "weekendPts": 51, "cashRackUsd": 1720 }
+      }
+    },
+    {
+      "id": "boulder-ridge",
+      "name": "Boulder Ridge Villas at Wilderness Lodge",
+      "area": "Magic Kingdom (Boat & Bus)",
+      "tier": "regular",
+      "recommendedBookingMonthsAhead": 11,
+      "rooms": {
+        "studio": { "label": "Deluxe Studio (sleeps 5)", "weekdayPts": 15, "weekendPts": 19, "cashRackUsd": 700 },
+        "oneBr": { "label": "1-Bedroom Villa (sleeps 4)", "weekdayPts": 31, "weekendPts": 37, "cashRackUsd": 1110 },
+        "twoBr": { "label": "2-Bedroom Villa (sleeps 8)", "weekdayPts": 41, "weekendPts": 50, "cashRackUsd": 1690 }
+      }
+    },
+    {
+      "id": "animal-kingdom",
+      "name": "Disney's Animal Kingdom Villas (Kidani / Jambo)",
+      "area": "Animal Kingdom (Savanna Views + Bus)",
+      "tier": "regular",
+      "recommendedBookingMonthsAhead": 7,
+      "rooms": {
+        "studio": { "label": "Savanna/Resort Studio (sleeps 4)", "weekdayPts": 14, "weekendPts": 18, "cashRackUsd": 640 },
+        "oneBr": { "label": "1-Bedroom Villa — 2 Baths at Kidani (sleeps 5)", "weekdayPts": 28, "weekendPts": 34, "cashRackUsd": 990 },
+        "twoBr": { "label": "2-Bedroom Villa — 3 Baths at Kidani (sleeps 9)", "weekdayPts": 38, "weekendPts": 46, "cashRackUsd": 1520 }
+      }
+    },
+    {
+      "id": "saratoga-springs",
+      "name": "Disney's Saratoga Springs Resort",
+      "area": "Disney Springs (Walk & Boat)",
+      "tier": "advantage",
+      "recommendedBookingMonthsAhead": 7,
+      "rooms": {
+        "studio": { "label": "Deluxe Studio (sleeps 4)", "weekdayPts": 12, "weekendPts": 15, "cashRackUsd": 520 },
+        "oneBr": { "label": "1-Bedroom Villa (sleeps 4)", "weekdayPts": 25, "weekendPts": 30, "cashRackUsd": 820 },
+        "twoBr": { "label": "2-Bedroom Villa (sleeps 8)", "weekdayPts": 34, "weekendPts": 41, "cashRackUsd": 1280 }
+      }
+    },
+    {
+      "id": "old-key-west",
+      "name": "Disney's Old Key West Resort",
+      "area": "Disney Springs (Boat & Bus · Largest Villas)",
+      "tier": "advantage",
+      "recommendedBookingMonthsAhead": 7,
+      "rooms": {
+        "studio": { "label": "Deluxe Studio — 2 Queen Beds (sleeps 4)", "weekdayPts": 11, "weekendPts": 14, "cashRackUsd": 495 },
+        "oneBr": { "label": "1-Bedroom Villa (sleeps 5)", "weekdayPts": 23, "weekendPts": 28, "cashRackUsd": 790 },
+        "twoBr": { "label": "2-Bedroom Villa (sleeps 9)", "weekdayPts": 31, "weekendPts": 38, "cashRackUsd": 1190 }
+      }
+    },
+    {
+      "id": "fort-wilderness-cabins",
+      "name": "The Cabins at Disney's Fort Wilderness (DVC)",
+      "area": "Magic Kingdom (Boat · Standalone Cabin)",
+      "tier": "regular",
+      "recommendedBookingMonthsAhead": 7,
+      "rooms": {
+        "studio": { "label": "Standalone 1-Bedroom Cabin (sleeps 6)", "weekdayPts": 17, "weekendPts": 21, "cashRackUsd": 610 },
+        "oneBr": { "label": "Standalone 1-Bedroom Cabin (sleeps 6)", "weekdayPts": 17, "weekendPts": 21, "cashRackUsd": 610 },
+        "twoBr": { "label": "2 Adjacent Cabins (sleeps 12)", "weekdayPts": 34, "weekendPts": 42, "cashRackUsd": 1220 }
+      }
+    }
+  ]
+}
