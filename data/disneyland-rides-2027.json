@@ -1,0 +1,39 @@
+{
+  "_meta": {
+    "updated": "2026-12-27",
+    "source": "Official Disneyland Resort (Disneyland Park & Disney California Adventure) height requirements and Rider Switch policies for 2027"
+  },
+  "rides": [
+    { "id": "dl-pirates", "name": "Pirates of the Caribbean", "park": "Disneyland Park", "minHeightIn": 0, "riderSwitch": false, "lightningLane": "Multi Pass", "thrill": "Family Boat" },
+    { "id": "dl-haunted-mansion", "name": "Haunted Mansion", "park": "Disneyland Park", "minHeightIn": 0, "riderSwitch": false, "lightningLane": "Multi Pass", "thrill": "Family Dark Ride" },
+    { "id": "dl-small-world", "name": "\"it's a small world\"", "park": "Disneyland Park", "minHeightIn": 0, "riderSwitch": false, "lightningLane": "Multi Pass", "thrill": "Gentle" },
+    { "id": "dl-peter-pan", "name": "Peter Pan's Flight", "park": "Disneyland Park", "minHeightIn": 0, "riderSwitch": false, "lightningLane": "Standby Only", "thrill": "Gentle" },
+    { "id": "dl-jungle-cruise", "name": "Jungle Cruise", "park": "Disneyland Park", "minHeightIn": 0, "riderSwitch": false, "lightningLane": "Standby Only", "thrill": "Gentle" },
+    { "id": "dl-runaway-railway", "name": "Mickey & Minnie's Runaway Railway", "park": "Disneyland Park", "minHeightIn": 0, "riderSwitch": false, "lightningLane": "Multi Pass", "thrill": "Family" },
+    { "id": "dl-buzz-lightyear", "name": "Buzz Lightyear Astro Blasters", "park": "Disneyland Park", "minHeightIn": 0, "riderSwitch": false, "lightningLane": "Multi Pass", "thrill": "Interactive" },
+    { "id": "dl-autopia", "name": "Autopia (32\" w/ 54\" driver; 54\" solo)", "park": "Disneyland Park", "minHeightIn": 32, "riderSwitch": true, "lightningLane": "Multi Pass", "thrill": "Gentle" },
+    { "id": "dl-gadgetcoaster", "name": "Chip 'n' Dale's GADGETcoaster", "park": "Disneyland Park", "minHeightIn": 35, "riderSwitch": true, "lightningLane": "Standby Only", "thrill": "Junior Coaster" },
+    { "id": "dl-smugglers-run", "name": "Millennium Falcon: Smugglers Run", "park": "Disneyland Park", "minHeightIn": 38, "riderSwitch": true, "lightningLane": "Multi Pass", "thrill": "Moderate" },
+    { "id": "dl-big-thunder", "name": "Big Thunder Mountain Railroad", "park": "Disneyland Park", "minHeightIn": 40, "riderSwitch": true, "lightningLane": "Multi Pass", "thrill": "Family Coaster" },
+    { "id": "dl-space-mountain", "name": "Space Mountain", "park": "Disneyland Park", "minHeightIn": 40, "riderSwitch": true, "lightningLane": "Multi Pass", "thrill": "Indoor Coaster" },
+    { "id": "dl-tianas-bayou", "name": "Tiana's Bayou Adventure", "park": "Disneyland Park", "minHeightIn": 40, "riderSwitch": true, "lightningLane": "Multi Pass", "thrill": "Log Flume" },
+    { "id": "dl-rise-of-resistance", "name": "Star Wars: Rise of the Resistance", "park": "Disneyland Park", "minHeightIn": 40, "riderSwitch": true, "lightningLane": "Single Pass", "thrill": "Headliner" },
+    { "id": "dl-star-tours", "name": "Star Tours – The Adventures Continue", "park": "Disneyland Park", "minHeightIn": 40, "riderSwitch": true, "lightningLane": "Multi Pass", "thrill": "Simulator" },
+    { "id": "dl-matterhorn", "name": "Matterhorn Bobsleds", "park": "Disneyland Park", "minHeightIn": 42, "riderSwitch": true, "lightningLane": "Multi Pass", "thrill": "Coaster" },
+    { "id": "dl-indiana-jones", "name": "Indiana Jones Adventure", "park": "Disneyland Park", "minHeightIn": 46, "riderSwitch": true, "lightningLane": "Multi Pass", "thrill": "Thrill Dark Ride" },
+    { "id": "dca-toy-story", "name": "Toy Story Midway Mania!", "park": "Disney California Adventure", "minHeightIn": 0, "riderSwitch": false, "lightningLane": "Multi Pass", "thrill": "Interactive" },
+    { "id": "dca-web-slingers", "name": "WEB SLINGERS: A Spider-Man Adventure", "park": "Disney California Adventure", "minHeightIn": 0, "riderSwitch": false, "lightningLane": "Multi Pass", "thrill": "Interactive" },
+    { "id": "dca-little-mermaid", "name": "The Little Mermaid ~ Ariel's Undersea Adventure", "park": "Disney California Adventure", "minHeightIn": 0, "riderSwitch": false, "lightningLane": "Multi Pass", "thrill": "Gentle" },
+    { "id": "dca-monsters-inc", "name": "Monsters, Inc. Mike & Sulley to the Rescue!", "park": "Disney California Adventure", "minHeightIn": 0, "riderSwitch": false, "lightningLane": "Multi Pass", "thrill": "Gentle" },
+    { "id": "dca-maters-junkyard", "name": "Mater's Junkyard Jamboree", "park": "Disney California Adventure", "minHeightIn": 32, "riderSwitch": true, "lightningLane": "Standby Only", "thrill": "Family Whip" },
+    { "id": "dca-luigis-roadsters", "name": "Luigi's Rollickin' Roadsters", "park": "Disney California Adventure", "minHeightIn": 32, "riderSwitch": true, "lightningLane": "Standby Only", "thrill": "Family" },
+    { "id": "dca-radiator-springs", "name": "Radiator Springs Racers", "park": "Disney California Adventure", "minHeightIn": 40, "riderSwitch": true, "lightningLane": "Single Pass", "thrill": "Headliner" },
+    { "id": "dca-guardians-breakout", "name": "Guardians of the Galaxy – Mission: BREAKOUT!", "park": "Disney California Adventure", "minHeightIn": 40, "riderSwitch": true, "lightningLane": "Multi Pass", "thrill": "Drop Tower" },
+    { "id": "dca-soarin", "name": "Soarin' Around the World / Over California", "park": "Disney California Adventure", "minHeightIn": 40, "riderSwitch": true, "lightningLane": "Multi Pass", "thrill": "Hang Glider" },
+    { "id": "dca-jumpin-jellyfish", "name": "Jumpin' Jellyfish", "park": "Disney California Adventure", "minHeightIn": 40, "riderSwitch": true, "lightningLane": "Standby Only", "thrill": "Gentle Drop" },
+    { "id": "dca-silly-symphony-tandem", "name": "Silly Symphony Swings (40\" tandem; 48\" solo)", "park": "Disney California Adventure", "minHeightIn": 40, "riderSwitch": true, "lightningLane": "Standby Only", "thrill": "Swings" },
+    { "id": "dca-goofys-sky-school", "name": "Goofy's Sky School", "park": "Disney California Adventure", "minHeightIn": 42, "riderSwitch": true, "lightningLane": "Multi Pass", "thrill": "Wild Mouse" },
+    { "id": "dca-grizzly-river", "name": "Grizzly River Run", "park": "Disney California Adventure", "minHeightIn": 42, "riderSwitch": true, "lightningLane": "Multi Pass", "thrill": "Water Raft" },
+    { "id": "dca-incredicoaster", "name": "Incredicoaster", "park": "Disney California Adventure", "minHeightIn": 48, "riderSwitch": true, "lightningLane": "Multi Pass", "thrill": "Launch Coaster" }
+  ]
+}

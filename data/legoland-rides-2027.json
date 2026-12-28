@@ -1,0 +1,33 @@
+{
+  "_meta": {
+    "updated": "2026-12-27",
+    "source": "Official LEGOLAND Florida & LEGOLAND California height and stroller wagon policies for 2027",
+    "wagonPolicy": "Unlike Disney parks, both LEGOLAND Florida and LEGOLAND California officially ALLOW stroller wagons (WonderFold, Veer, Keenz, Evenflo) inside the parks—just park them in designated stroller zones before boarding rides."
+  },
+  "rides": [
+    { "id": "llf-ninjago", "name": "LEGO NINJAGO The Ride", "park": "LEGOLAND Florida", "minHeightIn": 0, "companionUnderIn": 48, "thrill": "Interactive 4D" },
+    { "id": "llf-duplo-train", "name": "DUPLO Train & Play Valley", "park": "LEGOLAND Florida", "minHeightIn": 0, "companionUnderIn": 36, "thrill": "Toddler" },
+    { "id": "llf-grand-carousel", "name": "The Grand Carousel", "park": "LEGOLAND Florida", "minHeightIn": 0, "companionUnderIn": 42, "thrill": "Gentle" },
+    { "id": "llf-lost-kingdom", "name": "Lost Kingdom Adventure", "park": "LEGOLAND Florida", "minHeightIn": 30, "companionUnderIn": 48, "thrill": "Interactive Dark Ride" },
+    { "id": "llf-safari-trek", "name": "Safari Trek", "park": "LEGOLAND Florida", "minHeightIn": 34, "companionUnderIn": 48, "thrill": "Gentle Jeep" },
+    { "id": "llf-coastersaurus", "name": "Coastersaurus", "park": "LEGOLAND Florida", "minHeightIn": 36, "companionUnderIn": 42, "thrill": "Junior Wood Coaster" },
+    { "id": "llf-beetle-bounce", "name": "Beetle Bounce", "park": "LEGOLAND Florida", "minHeightIn": 36, "companionUnderIn": 42, "thrill": "Kid Drop Tower" },
+    { "id": "llf-merlins-challenge", "name": "Merlin's Challenge", "park": "LEGOLAND Florida", "minHeightIn": 36, "companionUnderIn": 48, "thrill": "Spinning Train" },
+    { "id": "llf-kid-power-towers", "name": "Kid Power Towers", "park": "LEGOLAND Florida", "minHeightIn": 38, "companionUnderIn": 48, "thrill": "Interactive Tower" },
+    { "id": "llf-dragon", "name": "The Dragon Coaster", "park": "LEGOLAND Florida", "minHeightIn": 40, "companionUnderIn": 48, "thrill": "Family Coaster" },
+    { "id": "llf-masters-of-flight", "name": "Masters of Flight (LEGO Movie)", "park": "LEGOLAND Florida", "minHeightIn": 40, "companionUnderIn": 52, "thrill": "Flying Theater" },
+    { "id": "llf-great-lego-race", "name": "The Great LEGO Race", "park": "LEGOLAND Florida", "minHeightIn": 42, "companionUnderIn": 48, "thrill": "Wild Mouse Coaster" },
+    { "id": "llf-aquazone", "name": "AQUAZONE Wave Racers", "park": "LEGOLAND Florida", "minHeightIn": 40, "companionUnderIn": 52, "thrill": "Water Spin" },
+    { "id": "llc-ninjago", "name": "LEGO NINJAGO The Ride", "park": "LEGOLAND California", "minHeightIn": 0, "companionUnderIn": 48, "thrill": "Interactive 4D" },
+    { "id": "llc-fairy-tale-brook", "name": "Fairy Tale Brook Boat Ride", "park": "LEGOLAND California", "minHeightIn": 0, "companionUnderIn": 42, "thrill": "Gentle Boat" },
+    { "id": "llc-duplo-launch", "name": "DUPLO Launch & Land", "park": "LEGOLAND California", "minHeightIn": 34, "companionUnderIn": 42, "thrill": "Toddler" },
+    { "id": "llc-coastersaurus", "name": "Coastersaurus", "park": "LEGOLAND California", "minHeightIn": 36, "companionUnderIn": 42, "thrill": "Junior Coaster" },
+    { "id": "llc-galacticoaster", "name": "GalactiCoaster (LEGO Galaxy)", "park": "LEGOLAND California", "minHeightIn": 36, "companionUnderIn": 48, "thrill": "Indoor Family Coaster" },
+    { "id": "llc-explorer-river", "name": "Explorer River Quest", "park": "LEGOLAND California", "minHeightIn": 36, "companionUnderIn": 48, "thrill": "Family Boat" },
+    { "id": "llc-emmets-flying", "name": "Emmet's Flying Adventure", "park": "LEGOLAND California", "minHeightIn": 40, "companionUnderIn": 52, "thrill": "Flying Theater" },
+    { "id": "llc-unikitty-drop", "name": "Unikitty's Disco Drop", "park": "LEGOLAND California", "minHeightIn": 40, "companionUnderIn": 48, "thrill": "Bounce Tower" },
+    { "id": "llc-gforce", "name": "G-Force Test Facility (40\" & age 4+)", "park": "LEGOLAND California", "minHeightIn": 40, "companionUnderIn": 48, "thrill": "Spinning Thrill" },
+    { "id": "llc-dragon", "name": "The Dragon", "park": "LEGOLAND California", "minHeightIn": 40, "companionUnderIn": 48, "thrill": "Family Coaster" },
+    { "id": "llc-technic-coaster", "name": "LEGO Technic Coaster", "park": "LEGOLAND California", "minHeightIn": 42, "companionUnderIn": 48, "thrill": "Wild Mouse Coaster" }
+  ]
+}
