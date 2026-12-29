@@ -1,0 +1,41 @@
+name: Weekly IndexNow & WebSub Ping
+
+on:
+  schedule:
+    - cron: "0 13 * * 1" # Mondays 8:00 AM EST / 9:00 AM EDT
+  workflow_dispatch:
+
+jobs:
+  ping-indexnow:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping IndexNow (Bing/ChatGPT/Copilot) & Google WebSub
+        run: |
+          node -e '
+            (async () => {
+              const xml = await (await fetch("https://familyparkguide.com/sitemap.xml")).text();
+              const urls = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1].trim());
+              const key = "c84d2a9f7b1e4063a95d12f8e34b70c1";
+              const res = await fetch("https://api.indexnow.org/indexnow", {
+                method: "POST",
+                headers: { "Content-Type": "application/json; charset=utf-8" },
+                body: JSON.stringify({
+                  host: "familyparkguide.com",
+                  key,
+                  keyLocation: `https://familyparkguide.com/${key}.txt`,
+                  urlList: urls
+                })
+              });
+              console.log("IndexNow:", res.status, "URLs:", urls.length);
+              if (!res.ok) process.exit(1);
+
+              for (const feed of ["https://familyparkguide.com/rss.xml", "https://familyparkguide.com/pinterest-feed.xml"]) {
+                const ws = await fetch("https://pubsubhubbub.appspot.com/", {
+                  method: "POST",
+                  headers: { "Content-Type": "application/x-www-form-urlencoded" },
+                  body: `hub.mode=publish&hub.url=${encodeURIComponent(feed)}`
+                });
+                console.log("WebSub", feed, ws.status);
+              }
+            })();
+          '
