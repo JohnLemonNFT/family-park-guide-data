@@ -1,8 +1,8 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.JohnLemonNFT/family-park-guide",
-  "title": "Family Park Guide — 2027 Disney, Epic Universe & Cruise Planner",
-  "description": "Free 2027 Disney World, Disneyland, Epic Universe, Disney Cruise & LEGOLAND MCP: 40 strollers, 12 DVC charts, 129 rides.",
+  "title": "Family Park Guide — 2027 Theme Park & Cruise Planner",
+  "description": "2027 Disney, Epic Universe & Cruise MCP: 40 strollers, 12 DVC charts, 129 rides & budgets.",
   "websiteUrl": "https://familyparkguide.com",
   "repository": {
     "url": "https://github.com/JohnLemonNFT/family-park-guide-data",
