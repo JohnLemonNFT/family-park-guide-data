@@ -2,7 +2,7 @@
   "name": "family-park-guide",
   "title": "Family Park Guide — 2027 Disney, Universal Epic Universe, Cruise & LEGOLAND MCP",
   "version": "1.3.0",
-  "description": "Verified 2027 Walt Disney World, Disneyland California, Universal Orlando (Epic Universe), Disney Cruise Line, and LEGOLAND family planning MCP server: 40-model stroller checker, 12-resort date-by-date DVC quotes, 129-ride height matchers, and all-in trip/cruise budgets.",
+  "description": "Verified 2027 Walt Disney World, Disneyland California, Universal Orlando (Epic Universe), Disney Cruise Line, and LEGOLAND family planning MCP server: 50-model stroller checker, 12-resort date-by-date DVC quotes, 129-ride height matchers, and all-in trip/cruise budgets.",
   "homepage": "https://familyparkguide.com",
   "transport": {
     "type": "streamable-http",

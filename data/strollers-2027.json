@@ -489,6 +489,126 @@
       "disneyApproved": false,
       "skylinerRollOn": false,
       "notes": "BANNED at Walt Disney World and Disneyland both as a prohibited stroller wagon AND for exceeding the 31\" max width (33.5\" W)."
+    },
+    {
+      "slug": "nuna-trvl-dubl",
+      "brand": "Nuna",
+      "model": "TRVL dubl",
+      "type": "Side-by-Side Double",
+      "widthIn": 30.5,
+      "lengthIn": 37.5,
+      "isWagon": false,
+      "disneyApproved": true,
+      "skylinerRollOn": false,
+      "notes": "Meets Disney's 31\" W x 52\" L size limit with half an inch to spare (30.5\" W x 37.5\" L). One-hand self-fold makes resort bus boarding easy; plan to fold on the Disney Skyliner."
+    },
+    {
+      "slug": "babytrend-expedition-double",
+      "brand": "Baby Trend",
+      "model": "Expedition Double Jogger",
+      "type": "Double Jogger",
+      "widthIn": 31.5,
+      "lengthIn": 46.0,
+      "isWagon": false,
+      "disneyApproved": false,
+      "skylinerRollOn": false,
+      "notes": "EXCEEDS Disney's 31\" max width limit at 31.5\"–32.5\" wide depending on wheel camber and trim. Do not risk gate rejection—rent a compliant City Mini GT2 Double or Zoe Twin instead."
+    },
+    {
+      "slug": "evenflo-pivot-xpand",
+      "brand": "Evenflo",
+      "model": "Pivot Xpand Modular Double",
+      "type": "Single-to-Double Tandem",
+      "widthIn": 26.5,
+      "lengthIn": 40.5,
+      "isWagon": false,
+      "disneyApproved": true,
+      "skylinerRollOn": true,
+      "notes": "Fits comfortably inside Disney's 31\" W x 52\" L limits in both single and tandem double setup (26.5\" W x 40.5\" L) and can typically roll onto the Disney Skyliner without folding."
+    },
+    {
+      "slug": "chicco-bravo-for-2",
+      "brand": "Chicco",
+      "model": "BravoFor2 Standing/Sitting Double",
+      "type": "Sit-and-Stand Tandem",
+      "widthIn": 23.25,
+      "lengthIn": 45.0,
+      "isWagon": false,
+      "disneyApproved": true,
+      "skylinerRollOn": true,
+      "notes": "Popular toddler-plus-preschooler Disney stroller that meets 2027 Disney size limits (23.25\" W x 45\" L). Narrow inline frame handles crowds and Skyliner gondolas smoothly."
+    },
+    {
+      "slug": "joovy-caboose-rs",
+      "brand": "Joovy",
+      "model": "Caboose / Caboose Ultralight Sit & Stand",
+      "type": "Sit-and-Stand Tandem",
+      "widthIn": 21.25,
+      "lengthIn": 38.0,
+      "isWagon": false,
+      "disneyApproved": true,
+      "skylinerRollOn": true,
+      "notes": "Ultra-compact sit-and-stand favorite for Disney parks (21.25\" W x 38\" L; Caboose RS trim is ~26\" W x 38\" L)—easily clears 31\" x 52\" and rolls straight onto the Skyliner."
+    },
+    {
+      "slug": "silver-cross-jet-5",
+      "brand": "Silver Cross",
+      "model": "Jet 5",
+      "type": "Overhead-Bin Travel Single",
+      "widthIn": 20.0,
+      "lengthIn": 33.0,
+      "isWagon": false,
+      "disneyApproved": true,
+      "skylinerRollOn": true,
+      "notes": "Meets Disney park rules with huge margin (20\" W x 33\" L) and folds small enough for most airplane overhead bins and effortless Disney bus boarding."
+    },
+    {
+      "slug": "zoe-tribe-single",
+      "brand": "Zoe",
+      "model": "Tribe / Tour V2 Single",
+      "type": "Compact Travel Single",
+      "widthIn": 20.5,
+      "lengthIn": 33.0,
+      "isWagon": false,
+      "disneyApproved": true,
+      "skylinerRollOn": true,
+      "notes": "Featherweight Disney fan-favorite (~13 lbs, 20.5\" W x 33\" L) with huge UPF 50+ canopy. Easily clears Disney's 31\" x 52\" limit and rolls onto the Skyliner."
+    },
+    {
+      "slug": "larktale-caravan-wagon",
+      "brand": "Larktale",
+      "model": "Caravan / Caravan Coupe Wagon",
+      "type": "Stroller Wagon",
+      "widthIn": 25.0,
+      "lengthIn": 44.0,
+      "isWagon": true,
+      "disneyApproved": false,
+      "skylinerRollOn": false,
+      "notes": "PROHIBITED at Walt Disney World and Disneyland despite fitting under 31\" x 52\" dimensions. Disney bans all push and pull stroller wagons unless granted a medical stroller-as-wheelchair tag. (Allowed at LEGOLAND!)"
+    },
+    {
+      "slug": "gladly-anthem-wagon",
+      "brand": "Gladly Family",
+      "model": "Anthem2 / Anthem4 Stroller Wagon",
+      "type": "Stroller Wagon",
+      "widthIn": 26.5,
+      "lengthIn": 42.0,
+      "isWagon": true,
+      "disneyApproved": false,
+      "skylinerRollOn": false,
+      "notes": "PROHIBITED at Disney World and Disneyland under Disney's strict zero-wagon rule (even when pushed like a stroller). Leave at home or rent a compliant Disney double stroller."
+    },
+    {
+      "slug": "babytrend-expedition-2-in-1-wagon",
+      "brand": "Baby Trend",
+      "model": "Expedition 2-in-1 Stroller Wagon PLUS",
+      "type": "Stroller Wagon",
+      "widthIn": 26.5,
+      "lengthIn": 41.5,
+      "isWagon": true,
+      "disneyApproved": false,
+      "skylinerRollOn": false,
+      "notes": "PROHIBITED at all Disney parks. Even though it is one of the most popular push wagons in the US and fits inside 31\" x 52\", security turns away all stroller wagons at the gates."
     }
   ]
 }

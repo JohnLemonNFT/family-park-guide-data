@@ -25,7 +25,7 @@ Add our zero-auth remote MCP server directly to any MCP client:
 
 | Tool | What It Calculates |
 | :--- | :--- |
-| `check_disney_stroller` | Checks 40 stroller & wagon models (or custom inches) against Disney's 31" × 52" cap, zero-wagon rule, and Skyliner roll-on size |
+| `check_disney_stroller` | Checks 50 stroller & wagon models (or custom inches) against Disney's 31" × 52" cap, zero-wagon rule, and Skyliner roll-on size |
 | `calculate_dvc_vs_cash_2027` | Date-by-date 2027 DVC point rental ($0 hotel tax) vs. Disney Direct cash (+12.5% FL hotel tax) across 12 Deluxe DVC resorts |
 | `match_wdw_rides_by_height` | Matches kids' heights across 36 Walt Disney World rides (Ride Together vs. Free Rider Switch) |
 | `match_universal_rides_by_height` | Matches kids' heights across 38 Universal Orlando & Epic Universe rides (+ Child Swap & mandatory free locker alerts) |
@@ -44,7 +44,7 @@ Add our zero-auth remote MCP server directly to any MCP client:
 
 ## Open JSON Datasets (`/data`)
 
-- `data/strollers-2027.json` — 40 stroller & wagon dimensions + Skyliner roll-on rules
+- `data/strollers-2027.json` — 50 stroller & wagon dimensions + Skyliner roll-on rules
 - `data/wdw-rides-2027.json` — 36 Walt Disney World rides + height & Lightning Lane tiers
 - `data/universal-rides-2027.json` — 38 Universal Orlando & Epic Universe rides + locker rules
 - `data/disneyland-rides-2027.json` — 31 Disneyland & DCA rides
