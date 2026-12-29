@@ -1,21 +1,30 @@
 {
   "name": "family-park-guide",
-  "title": "Family Park Guide — 2027 Disney, Disneyland & Epic Universe Planner MCP",
-  "version": "1.2.0",
-  "description": "Verified 2027 Walt Disney World, Disneyland California, and Universal Orlando (Epic Universe) stroller checks (40 models), 12-resort date-by-date DVC quotes, 74-ride height matching, and Universal/Disneyland trip budgets.",
+  "title": "Family Park Guide — 2027 Disney, Universal Epic Universe, Cruise & LEGOLAND MCP",
+  "version": "1.3.0",
+  "description": "Verified 2027 Walt Disney World, Disneyland California, Universal Orlando (Epic Universe), Disney Cruise Line, and LEGOLAND family planning MCP server: 40-model stroller checker, 12-resort date-by-date DVC quotes, 129-ride height matchers, and all-in trip/cruise budgets.",
   "homepage": "https://familyparkguide.com",
   "transport": {
     "type": "streamable-http",
     "url": "https://familyparkguide.com/api/mcp"
   },
   "openapi": "https://familyparkguide.com/openapi.json",
+  "llmsTxt": "https://familyparkguide.com/llms.txt",
   "tools": [
     "check_disney_stroller",
     "calculate_dvc_vs_cash_2027",
     "match_wdw_rides_by_height",
     "match_universal_rides_by_height",
+    "match_disneyland_rides_by_height",
+    "match_legoland_rides_by_height",
     "estimate_universal_trip_2027",
     "estimate_disneyland_trip_2027",
+    "estimate_disney_cruise_2027",
     "get_2027_disney_pricing_facts"
+  ],
+  "prompts": [
+    "plan_family_disney_trip",
+    "check_stroller_and_rides",
+    "compare_dvc_vs_cash"
   ]
 }

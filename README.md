@@ -1,21 +1,15 @@
-# Family Park Guide — 2027 Disney & Universal Open Data + Public MCP Server
+# Family Park Guide — 2027 Theme Park & Cruise Open Data + Remote MCP Server
 
-Verified, machine-readable 2027 family theme park datasets and public **Model Context Protocol (MCP)** server maintained by **[Family Park Guide](https://familyparkguide.com)** (`https://familyparkguide.com`).
+Verified 2027 family trip-planning datasets, OpenAPI 3.1 REST endpoints, and a free remote **Model Context Protocol (MCP)** server for **Walt Disney World, Disneyland California, Universal Orlando (including Epic Universe), Disney Cruise Line, and LEGOLAND**.
 
-Covers **Walt Disney World**, **Disneyland**, and **Universal Orlando Resort (including Epic Universe)**.
+- **Website (15 Free Single-Screen Planners):** https://familyparkguide.com
+- **Remote MCP Endpoint (Streamable HTTP / JSON-RPC 2.0, No Auth Required):** `https://familyparkguide.com/api/mcp`
+- **OpenAPI 3.1 Spec (ChatGPT Custom GPT Actions):** https://familyparkguide.com/openapi.json
+- **LLM Context Index:** https://familyparkguide.com/llms.txt
 
-## Live Public AI Endpoints (Free, Read-Only, CORS-Enabled)
+## Quick Connect (Claude, Cursor, Windsurf, MCP Clients)
 
-| Endpoint | Purpose |
-| --- | --- |
-| [`https://familyparkguide.com/api/mcp`](https://familyparkguide.com/api/mcp) | **Public MCP Server (JSON-RPC 2.0)** — 5 live tools (`check_disney_stroller`, `calculate_dvc_vs_cash_2027`, `match_wdw_rides_by_height`, `match_universal_rides_by_height`, `get_2027_disney_pricing_facts`) |
-| [`https://familyparkguide.com/openapi.json`](https://familyparkguide.com/openapi.json) | **OpenAPI 3.1.0 Spec** — Ready for 1-click ChatGPT Custom GPT Actions import |
-| [`https://familyparkguide.com/api/v1/stroller-check?q=UPPAbaby%20Vista`](https://familyparkguide.com/api/v1/stroller-check?q=UPPAbaby%20Vista) | REST check against 40 verified strollers/wagons & Disney's 31" × 52" rules |
-| [`https://familyparkguide.com/api/v1/dvc-quote?resort=polynesian&room=studio&in=2027-05-09&out=2027-05-15`](https://familyparkguide.com/api/v1/dvc-quote?resort=polynesian&room=studio&in=2027-05-09&out=2027-05-15) | REST 2027 date-by-date DVC point rental ($0 tax) vs. Disney cash (+12.5% tax) across 12 WDW resorts |
-| [`https://familyparkguide.com/api/v1/ride-match?heights=36,42&resort=both`](https://familyparkguide.com/api/v1/ride-match?heights=36,42&resort=both) | REST height matcher across all 74 Disney World & Universal Orlando (Epic Universe) rides |
-| [`https://familyparkguide.com/llms.txt`](https://familyparkguide.com/llms.txt) | Concise LLM-ready index & canonical 2027 rules |
-
-## Connect the Public MCP Server (Claude, Cursor, Windsurf, AI Agents)
+Add our zero-auth remote MCP server directly to any MCP client:
 
 ```json
 {
@@ -27,16 +21,38 @@ Covers **Walt Disney World**, **Disneyland**, and **Universal Orlando Resort (in
 }
 ```
 
-## Included 2027 Datasets (`/data`)
+## 10 Live MCP Tools
 
-1. **`data/strollers-2027.json`** — 40 verified single, double, tandem, jogger, and wagon models checked against Disney's 31" W × 52" L maximum, zero-wagon rule, and Disney Skyliner roll-on compatibility. Interactive tool: [familyparkguide.com/tools/disney-stroller-checker](https://familyparkguide.com/tools/disney-stroller-checker)
-2. **`data/dvc-charts-2027.json`** — 12 Walt Disney World DVC resorts × 3 villa sizes (Studio, 1BR, 2BR) × 7 seasonal 2027 travel periods with weekday/weekend point multipliers and cash rack baselines. Interactive tool: [familyparkguide.com/tools/dvc-vs-cash-calculator](https://familyparkguide.com/tools/dvc-vs-cash-calculator)
-3. **`data/wdw-rides-2027.json`** — 36 major Walt Disney World attractions across Magic Kingdom, EPCOT, Hollywood Studios, and Animal Kingdom with exact height minimums, Rider Switch flags, and Lightning Lane tiers. Interactive tool: [familyparkguide.com/tools/ride-height-planner](https://familyparkguide.com/tools/ride-height-planner)
-4. **`data/universal-rides-2027.json`** — 38 live 2027 Universal Orlando Resort attractions across **Epic Universe**, **Islands of Adventure**, and **Universal Studios Florida** with height cutoffs, `<48"` supervising companion rules, free Child Swap, and mandatory locker / metal-detector flags. Interactive tool: [familyparkguide.com/tools/universal-ride-height-planner](https://familyparkguide.com/tools/universal-ride-height-planner)
-5. **`data/pricing-2027.json`** — Verified 2027 Disney Dining Plan rates (Quick-Service, Standard, returning Deluxe; 2026 Kids Eat Free ended), Lightning Lane Multi Pass / Single Pass dynamic ranges, and Florida lodging/sales tax rates.
+| Tool | What It Calculates |
+| :--- | :--- |
+| `check_disney_stroller` | Checks 40 stroller & wagon models (or custom inches) against Disney's 31" × 52" cap, zero-wagon rule, and Skyliner roll-on size |
+| `calculate_dvc_vs_cash_2027` | Date-by-date 2027 DVC point rental ($0 hotel tax) vs. Disney Direct cash (+12.5% FL hotel tax) across 12 Deluxe DVC resorts |
+| `match_wdw_rides_by_height` | Matches kids' heights across 36 Walt Disney World rides (Ride Together vs. Free Rider Switch) |
+| `match_universal_rides_by_height` | Matches kids' heights across 38 Universal Orlando & Epic Universe rides (+ Child Swap & mandatory free locker alerts) |
+| `match_disneyland_rides_by_height` | Matches kids' heights across 31 Disneyland Park & Disney California Adventure rides |
+| `match_legoland_rides_by_height` | Matches kids' heights across 24 LEGOLAND FL & CA rides (+ confirms Stroller Wagons Allowed policy) |
+| `estimate_universal_trip_2027` | 2027 Universal Orlando & Epic Universe all-in budget + Signature Express hotel break-even check |
+| `estimate_disneyland_trip_2027` | 2027 Disneyland Anaheim budget with 17% lodging tax, $0 CA ticket tax & walkable Harbor Blvd savings |
+| `estimate_disney_cruise_2027` | 2027 Disney Cruise Line true cost (Wish/Treasure/Destiny/Dream/Fantasy/Magic/Wonder, $16/$27.25 gratuities incl. infants, $10/hr nursery) |
+| `get_2027_disney_pricing_facts` | Canonical 2027 Dining Plan rates, Lightning Lane dynamic ranges, DVC point tiers & stroller policies |
 
-## Attribution & License
+## 3 Guided MCP Prompts
 
-Released under **CC-BY-4.0** for open research, search engines, and AI assistants. Please attribute data to **[Family Park Guide](https://familyparkguide.com)**.
+- `plan_family_disney_trip` — End-to-end 2027 family ride, budget & DVC plan
+- `check_stroller_and_rides` — One-shot stroller compliance + ride height breakdown
+- `compare_dvc_vs_cash` — Date-by-date 2027 DVC vs. cash comparison
 
-*Family Park Guide is an independent family travel resource with no affiliation to The Walt Disney Company or Universal Destinations & Experiences.*
+## Open JSON Datasets (`/data`)
+
+- `data/strollers-2027.json` — 40 stroller & wagon dimensions + Skyliner roll-on rules
+- `data/wdw-rides-2027.json` — 36 Walt Disney World rides + height & Lightning Lane tiers
+- `data/universal-rides-2027.json` — 38 Universal Orlando & Epic Universe rides + locker rules
+- `data/disneyland-rides-2027.json` — 31 Disneyland & DCA rides
+- `data/legoland-rides-2027.json` — 24 LEGOLAND Florida & California rides
+- `data/dvc-charts-2027.json` — 12 DVC resorts, 2027 point tiers & travel periods
+- `data/pricing-2027.json` — 2027 Dining Plan, Lightning Lane & tax facts
+- `data/best-months-2027.json` — 2027 month-by-month weather, crowd & Easter March 28 shift
+
+## Disclaimer
+
+Family Park Guide is an independent family travel resource with no affiliation to The Walt Disney Company, Universal Destinations & Experiences, or Merlin Entertainments.
