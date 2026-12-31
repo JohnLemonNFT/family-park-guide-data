@@ -1,30 +1,49 @@
 {
   "name": "family-park-guide",
-  "title": "Family Park Guide — 2027 Disney, Universal Epic Universe, Cruise & LEGOLAND MCP",
-  "version": "1.3.0",
-  "description": "Verified 2027 Walt Disney World, Disneyland California, Universal Orlando (Epic Universe), Disney Cruise Line, and LEGOLAND family planning MCP server: 50-model stroller checker, 12-resort date-by-date DVC quotes, 129-ride height matchers, and all-in trip/cruise budgets.",
+  "registryId": "io.github.JohnLemonNFT/family-park-guide",
+  "version": "1.4.0",
+  "description": "Free remote MCP server & OpenAPI 3.1 platform for 2027 Walt Disney World, Disneyland, Universal Epic Universe, Disney Cruise Line, and LEGOLAND family trip planning (15 live tools, 4 structured 2027 datasets, 5 guided prompts, 50 strollers, 12 DVC resorts, 129 attractions).",
   "homepage": "https://familyparkguide.com",
+  "hub": "https://familyparkguide.com/ai",
   "transport": {
     "type": "streamable-http",
     "url": "https://familyparkguide.com/api/mcp"
   },
+  "authentication": {
+    "type": "none"
+  },
   "openapi": "https://familyparkguide.com/openapi.json",
-  "llmsTxt": "https://familyparkguide.com/llms.txt",
+  "llms": "https://familyparkguide.com/llms.txt",
+  "llmsFull": "https://familyparkguide.com/llms-full.txt",
+  "repository": "https://github.com/JohnLemonNFT/family-park-guide-data",
   "tools": [
     "check_disney_stroller",
     "calculate_dvc_vs_cash_2027",
     "match_wdw_rides_by_height",
     "match_universal_rides_by_height",
-    "match_disneyland_rides_by_height",
-    "match_legoland_rides_by_height",
     "estimate_universal_trip_2027",
     "estimate_disneyland_trip_2027",
+    "match_disneyland_rides_by_height",
     "estimate_disney_cruise_2027",
-    "get_2027_disney_pricing_facts"
+    "match_legoland_rides_by_height",
+    "get_2027_disney_pricing_facts",
+    "estimate_wdw_trip_budget_2027",
+    "calculate_disney_booking_timeline_2027",
+    "calculate_dining_plan_breakeven_2027",
+    "calculate_lightning_lane_cost_2027",
+    "find_best_family_resort_2027"
+  ],
+  "resources": [
+    "fpg://datasets/2027-facts",
+    "fpg://datasets/strollers-2027",
+    "fpg://datasets/dvc-charts-2027",
+    "fpg://datasets/ride-heights-2027"
   ],
   "prompts": [
     "plan_family_disney_trip",
     "check_stroller_and_rides",
-    "compare_dvc_vs_cash"
+    "compare_dvc_vs_cash",
+    "plan_disney_cruise_2027",
+    "calculate_60_day_booking_dates"
   ]
 }
