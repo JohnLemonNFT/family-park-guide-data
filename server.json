@@ -2,13 +2,13 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.JohnLemonNFT/family-park-guide",
   "title": "Family Park Guide \u2014 2027 Theme Park & Cruise Planner",
-  "description": "16-tool 2027 Disney, Epic Universe & Cruise MCP: 4-way showdown, 50 strollers, DVC & rides.",
+  "description": "17-tool 2027 Disney, Epic Universe & Cruise MCP: park itineraries, showdown, strollers & DVC.",
   "websiteUrl": "https://familyparkguide.com/ai",
   "repository": {
     "url": "https://github.com/JohnLemonNFT/family-park-guide-data",
     "source": "github"
   },
-  "version": "1.5.0",
+  "version": "1.6.0",
   "remotes": [
     {
       "type": "streamable-http",
