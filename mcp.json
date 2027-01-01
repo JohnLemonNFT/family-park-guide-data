@@ -1,8 +1,8 @@
 {
   "name": "family-park-guide",
   "registryId": "io.github.JohnLemonNFT/family-park-guide",
-  "version": "1.5.0",
-  "description": "Free remote MCP server & OpenAPI 3.1 platform for 2027 Walt Disney World, Disneyland, Universal Epic Universe, Disney Cruise Line, and LEGOLAND family trip planning (16 live tools incl. 4-Way Vacation Showdown, 4 structured 2027 datasets, 5 guided prompts, 50 strollers, 12 DVC resorts, 129 attractions).",
+  "version": "1.6.0",
+  "description": "Free remote MCP server & OpenAPI 3.1 platform for 2027 Walt Disney World, Disneyland, Universal Epic Universe, Disney Cruise Line, and LEGOLAND family trip planning (17 live tools incl. 4-Way Vacation Showdown & 7-Park Day Itinerary Builder, 4 structured 2027 datasets, 5 guided prompts, 50 strollers, 12 DVC resorts, 129 attractions).",
   "homepage": "https://familyparkguide.com",
   "hub": "https://familyparkguide.com/ai",
   "transport": {
@@ -32,7 +32,8 @@
     "calculate_dining_plan_breakeven_2027",
     "calculate_lightning_lane_cost_2027",
     "find_best_family_resort_2027",
-    "compare_2027_family_vacations"
+    "compare_2027_family_vacations",
+    "build_2027_park_day_itinerary"
   ],
   "resources": [
     "fpg://datasets/2027-facts",
